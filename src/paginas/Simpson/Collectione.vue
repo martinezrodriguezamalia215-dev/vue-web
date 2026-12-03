@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {Card,CardContent } from '@/components/ui/card'
 import { computed, ref } from 'vue'
-import {characters, type  Character } from './data'
+import {characters, } from './data'
 import { useRouter } from 'vue-router'
 
 
@@ -44,7 +44,7 @@ const paginaNumeri: number[] = [...Array(totalPaginae).keys()].map(i => i + 1)
     <div class="grid grid-cols-2 md:grid-cols-3 gap-8 mx-auto ">
     
           <Card
-              class="cursor-pointer w-[220px] h-240px] hover:bg-simpsons-red hover:text-white transition-colors"
+              class="cursor-pointer w-55 h-240px] hover:bg-simpsons-red hover:text-white transition-colors"
               v-for="character in listaSimpson"
               :key="character.id"
               >

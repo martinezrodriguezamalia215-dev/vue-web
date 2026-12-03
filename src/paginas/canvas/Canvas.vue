@@ -1,0 +1,56 @@
+<script setup lang="ts">
+import { onMounted, ref } from 'vue';
+
+
+
+
+const canvasRef = ref<HTMLCanvasElement | null>(null);
+
+onMounted(() => {
+    const ctx = canvasRef.value?.getContext('2d');
+    if (!ctx) return
+    
+    ctx.fillStyle = 'orange'
+    ctx.fillRect(50, 50, 150 ,150)
+    
+
+})
+
+function facereClick(event: MouseEvent) {
+  const canvas = canvasRef.value
+  const ctx = canvas?.getContext('2d')
+  if (!canvas || !ctx) return
+
+  const rect = canvas.getBoundingClientRect()
+  const x = event.clientX - rect.left
+  const y = event.clientY - rect.top
+
+  ctx.fillStyle = 'purple'
+  ctx.beginPath()
+  ctx.arc(x, y, 10, 0, Math.PI * 2)
+  ctx.fill()
+}
+
+</script>
+
+
+<template>
+    <canvas  
+    width="600"
+    height="500"
+    class="border border-amber-800 m-10"
+    ref="canvasRef"
+    @click="facereClick"
+    >
+    
+    
+    
+    
+    </canvas>
+</template>
+
+
+
+<style scoped>
+
+</style>

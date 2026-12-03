@@ -6,7 +6,7 @@ import { useFavoritos } from '@/stores/useFavoritos';
 import { storeToRefs } from 'pinia';
 
 const favoritosStore = useFavoritos()
-const {totalFavoritos} = storeToRefs(favoritosStore)
+storeToRefs(favoritosStore)
 
 
 

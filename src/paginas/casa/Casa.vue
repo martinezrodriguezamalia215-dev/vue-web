@@ -3,10 +3,8 @@ import { Button } from '@/components/ui/button'
 import { RouterLink, useRouter } from 'vue-router';
 import {
   Dialog,
-  DialogClose,
   DialogContent,
   DialogDescription,
-  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -54,6 +52,10 @@ const cumKeyPressumEnter = (eventus: KeyboardEvent) => {
       </p>
 
         <div class="z-10">
+
+        <Button variant="domus" class="mr-2">
+            <RouterLink to="/canvas">Canvas </RouterLink>
+          </Button>
           <!-- <Button variant="domus" class="mr-2"> -->
             <!-- <RouterLink to="/indecision">Si o no </RouterLink> -->
           <!-- </Button> -->
@@ -68,7 +70,7 @@ const cumKeyPressumEnter = (eventus: KeyboardEvent) => {
                     </Button>
                 </DialogTrigger>
 
-                <DialogContent class="sm:max-w-[425px] bg-domus-navy text-white border-domus-cyan border-2">
+                <DialogContent class="sm:max-w-106.25 bg-domus-navy text-white border-domus-cyan border-2">
                   <DialogHeader>
                     <DialogTitle class="text-white">Pregúntame</DialogTitle>
                     <DialogDescription class="text-gray-400">

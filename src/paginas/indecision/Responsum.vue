@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { getYesNo, type YesNoTipus } from '@/actions/getYesNo.actio';
-import { Loader, Loader2 } from '@lucide/vue';
+import { Loader2 } from '@lucide/vue';
 import { onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 
@@ -36,7 +36,7 @@ onMounted(async () => {
 		<img class="h-screen w-screen absolute top-0 left-0 object-cover" src="/imagines/github.jpg" alt="" />
 		<div class="absolute w-screen h-screen top-0 left-0 bg-black opacity-40"></div>
 
-		<div class="relative mt-[180px]">
+		<div class="relative mt-45">
 			<p class="text-4xl text-white font-medium mt-14">{{ quaestio }}</p> 
 			
 			<div class="flex justify-center items-center mt-60">
@@ -49,7 +49,7 @@ onMounted(async () => {
 	<div v-else>
 		<img v-if="YesNo.image === ''" class="h-screen w-screen absolute top-0 left-0 object-cover" src="/imagines/github.jpg" alt="" />
 		<img v-else class="h-screen w-screen absolute top-0 left-0 object-cover" :src="YesNo.image" alt="" />
-		<div class="relative mt-[180px]">
+		<div class="relative mt-45">
 			<p class="text-4xl text-white font-medium mt-14">{{ quaestio }}</p> 
 				<p class="text-6xl text-white font-bold mt-60 "> 
 					{{ YesNo.answer === 'yes' ? 'Sí' : 'No!!' }}
